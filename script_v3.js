@@ -104,80 +104,61 @@ timelineItems.forEach(item => timelineObserver.observe(item));
 /* ---------- PROJECT DATA ---------- */
 const projectData = {
   proj1: {
-    title: 'GradLink',
-    emoji: '🎓',
-    bg: 'linear-gradient(135deg, #2d1b69 0%, #11998e 100%)',
-    match: '95% Match',
-    year: '2024',
-    rating: '★★★★½ 4.8/5',
-    stack: 'Python, SQL, HTML, CSS, JavaScript',
-    desc: 'GradLink is an alumni networking and management platform that connects graduates with their alma mater. It streamlines alumni registration, event management, and networking — enabling institutions to maintain strong relationships with their alumni community through an intuitive web interface.',
+    title: 'MannMitra – Mental Wellness Platform',
+    emoji: '🧠',
+    bg: 'linear-gradient(135deg, #1a1a2e 0%, #e50914 80%)',
+    match: '98% Match',
+    year: 'Feb 2026 – Mar 2026',
+    rating: '★★★★★ 5.0/5',
+    stack: 'React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Supabase, Recharts, Framer Motion',
+    desc: 'A full-stack mental wellness platform engineered with 6 interactive modules (Dashboard, Journal, Insights, AI Companion, Mood Prediction, Settings) and deployed on Vercel. Combines mood trend visualization, smooth animations, secure authentication, and 24/7 AI companion support.',
     features: [
-      'Alumni registration and profile management',
-      'Event creation and RSVP tracking',
-      'Alumni directory with search and filters',
-      'Database-driven backend with SQL',
-      'Responsive web interface',
+      '6 modules: Dashboard, Journal, Insights, AI Companion, Mood Prediction & Settings',
+      'Built with React 19, TypeScript, Tailwind CSS v4, and shadcn/ui; deployed on Vercel',
+      'Mood trend visualizations powered by Recharts',
+      'Smooth UI transitions and micro-interactions with Framer Motion',
+      'Integrated Supabase (PostgreSQL + Auth) and an AI companion chat for 24/7 support',
     ],
     live: '#',
-    github: 'https://github.com/lakshya076/GradLink',
+    github: 'https://github.com/Moksh-Rastogi/mannmitra_ui',
   },
   proj2: {
-    title: 'AI Virtual Assistant',
-    emoji: '🤖',
-    bg: 'linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)',
-    match: '97% Match',
-    year: '2025',
-    rating: '★★★★★ 4.9/5',
-    stack: 'Python, Speech Recognition, pyttsx3, NLP, Automation',
-    desc: 'An AI-powered virtual assistant inspired by JARVIS from Iron Man. This intelligent desktop companion can understand voice commands, perform system operations, browse the web, send emails, play music, deliver news updates, and much more — all through natural language interaction with a futuristic conversational interface.',
-    features: [
-      'Voice-activated command recognition using Speech Recognition',
-      'Natural language processing for intent understanding',
-      'System automation: open apps, control volume, shutdown/restart',
-      'Web browsing, Wikipedia search, and real-time weather/news updates',
-      'Email sending, music playback, and jokes on demand',
-    ],
-    live: '#',
-    github: null,
-  },
-  proj3: {
-    title: 'EHR System',
+    title: 'EHR System – Electronic Health Record',
     emoji: '🏥',
     bg: 'linear-gradient(135deg, #134e5e 0%, #71b280 100%)',
     match: '96% Match',
-    year: '2025',
+    year: 'Nov 2025 – Dec 2025',
     rating: '★★★★★ 4.9/5',
-    stack: 'C++, Data Structures, OOP, FLTK GUI',
-    desc: 'A GUI-based Electronic Health Record system demonstrating the power of core data structures (Graphs, Hash Tables, Doubly Linked Lists) in C++ to manage and visualize healthcare data. It efficiently handles doctor-patient relationships and maintains detailed medical history using the FLTK library.',
+    stack: 'C++, FLTK, DSA, OOP',
+    desc: 'A GUI-based Electronic Health Record system architected in C++ with FLTK. Demonstrates core data structures in a real-world healthcare application for fast lookups, chronological record tracking, and doctor-patient relationship modeling.',
     features: [
-      'Hash Table (O(1) lookup) for instant doctor/patient access',
-      'Graph (Adjacency List) for many-to-many doctor-patient relationships',
-      'Doubly Linked List for chronological medical history timeline',
-      'FLTK-based graphical user interface',
-      'Advanced querying and reporting features',
+      'Hash tables for O(1) average patient and doctor lookup',
+      'Doubly linked list for chronological medical history',
+      'Graph (adjacency list) modeling many-to-many doctor-patient relationships',
+      'Case-insensitive keyword search across 3 record fields (symptoms, diagnosis, prescription)',
+      'Desktop graphical user interface built with FLTK',
     ],
     live: '#',
     github: 'https://github.com/Moksh-Rastogi/Electronic-Health-Record-System',
   },
-  proj4: {
-    title: 'MannMitra',
-    emoji: '🧠',
-    bg: 'linear-gradient(135deg, #1a1a2e 0%, #e50914 80%)',
-    match: '98% Match',
-    year: '2026',
-    rating: '★★★★★ 5.0/5',
-    stack: 'Next.js, TypeScript, CSS, v0',
-    desc: 'MannMitra is a mental health and wellness platform built with Next.js and TypeScript. It provides a supportive digital space for users to access mental health resources, track their wellbeing, and connect with helpful tools — all through a modern, responsive web interface.',
+  proj3: {
+    title: 'Jarvis – AI Voice Assistant',
+    emoji: '🤖',
+    bg: 'linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)',
+    match: '97% Match',
+    year: 'Jun 2025 – Jul 2025',
+    rating: '★★★★★ 4.9/5',
+    stack: 'Python, Kivy, SpeechRecognition, REST APIs, sounddevice',
+    desc: 'A voice-activated desktop assistant built in Python with a Kivy UI. Supports hands-free productivity and everyday automation across news, weather, email, YouTube, Wikipedia, and system apps via integrated APIs.',
     features: [
-      'Built with Next.js for fast, server-rendered pages',
-      'TypeScript for type-safe, maintainable code',
-      'Modern responsive UI with custom components',
-      'Mental health resource library',
-      'User-friendly wellness tracking',
+      '15 voice commands (news, weather, email, YouTube, Wikipedia, system apps)',
+      '4 integrated REST APIs for live information and actions',
+      'Multithreaded speech recognition for responsive hands-free control',
+      'Hotkey activation for quick command triggering',
+      'Real-time audio-reactive UI built with Kivy and sounddevice',
     ],
     live: '#',
-    github: 'https://github.com/Moksh-Rastogi/mannmitra_ui',
+    github: null,
   },
 };
 
@@ -224,23 +205,63 @@ function closeModal() {
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-/* ---------- CONTACT FORM ---------- */
-document.getElementById('contactForm').addEventListener('submit', function(e) {
+/* ---------- CONTACT FORM (FORMSPREE) ---------- */
+document.getElementById('contactForm').addEventListener('submit', async function (e) {
   e.preventDefault();
+  const form = this;
   const btn = document.getElementById('submitBtn');
+  const action = form.getAttribute('action') || '';
+
+  if (!action || action.includes('YOUR_FORM_ID')) {
+    showToast('⚠️ Contact form not configured yet — add your Formspree form ID.');
+    return;
+  }
+
   btn.innerHTML = '<span class="btn-icon">⏳</span> Sending...';
   btn.disabled = true;
-  setTimeout(() => {
-    showToast('✅ Message sent! I\'ll respond ASAP.');
-    btn.innerHTML = '<span class="btn-icon">✓</span> Sent!';
-    btn.style.background = '#46d369';
-    this.reset();
-    setTimeout(() => {
+
+  const formData = new FormData(form);
+  const subject = formData.get('subject');
+  if (subject) {
+    formData.set('_subject', `Portfolio Contact: ${subject}`);
+  }
+
+  try {
+    const response = await fetch(action, {
+      method: 'POST',
+      body: formData,
+      headers: { Accept: 'application/json' },
+    });
+
+    if (response.ok) {
+      showToast('✅ Message sent! I\'ll respond ASAP.');
+      btn.innerHTML = '<span class="btn-icon">✓</span> Sent!';
+      btn.style.background = '#46d369';
+      form.reset();
+      setTimeout(() => {
+        btn.innerHTML = '<span class="btn-icon">▶</span> Send Message';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+    } else {
+      let errorMsg = '❌ Could not send message. Please try again.';
+      try {
+        const data = await response.json();
+        if (data && Array.isArray(data.errors) && data.errors.length > 0) {
+          errorMsg = `❌ ${data.errors.map(err => err.message).join(', ')}`;
+        }
+      } catch {
+        // Ignore JSON parse errors and keep default message.
+      }
+      showToast(errorMsg);
       btn.innerHTML = '<span class="btn-icon">▶</span> Send Message';
-      btn.style.background = '';
       btn.disabled = false;
-    }, 3000);
-  }, 1800);
+    }
+  } catch {
+    showToast('❌ Network error. Please check your connection or email me directly.');
+    btn.innerHTML = '<span class="btn-icon">▶</span> Send Message';
+    btn.disabled = false;
+  }
 });
 
 /* ---------- TOAST ---------- */
@@ -253,7 +274,7 @@ function showToast(message) {
 
 /* ---------- SOCIAL CARD INTERACTION ---------- */
 document.querySelectorAll('.social-card').forEach(card => {
-  card.addEventListener('click', function(e) {
+  card.addEventListener('click', function (e) {
     const name = this.querySelector('.social-name').textContent;
     if (this.getAttribute('href') === '#') {
       e.preventDefault();
@@ -292,7 +313,7 @@ window.addEventListener('scroll', () => {
 /* ---------- PROJECT CARD ADD LIST ---------- */
 const addedProjects = new Set();
 document.querySelectorAll('.proj-btn.add').forEach(btn => {
-  btn.addEventListener('click', function(e) {
+  btn.addEventListener('click', function (e) {
     e.stopPropagation();
     const card = this.closest('.project-card');
     const name = card.querySelector('.project-name').textContent;
@@ -340,7 +361,7 @@ document.querySelectorAll('.proj-btn.like').forEach(btn => {
     btn.style.color = '#46d369';
   }
 
-  btn.addEventListener('click', function(e) {
+  btn.addEventListener('click', function (e) {
     e.stopPropagation();
     const likes = getLikes();
     const likedState = getLikedState();

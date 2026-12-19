@@ -708,7 +708,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .projects-section { background: var(--black); }
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 8px;
 }
 .project-card {
